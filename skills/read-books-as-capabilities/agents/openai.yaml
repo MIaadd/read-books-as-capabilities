@@ -1,0 +1,4 @@
+interface:
+  display_name: "Read Books as Capabilities"
+  short_description: "Turn complete books into personalized skills and agents"
+  default_prompt: "Use $read-books-as-capabilities to read this complete book, identify what matters to me, and turn it into a personalized learning path and reusable capabilities."

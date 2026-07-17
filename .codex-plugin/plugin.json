@@ -1,0 +1,19 @@
+{
+  "name": "read-books-as-capabilities",
+  "version": "0.1.0",
+  "description": "Turn complete books into personalized learning, mental models, reusable skills, and bounded AI agents using NotebookLM-grounded analysis.",
+  "author": {
+    "name": "Miaad Noferesti"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Read Books As Capabilities",
+    "shortDescription": "Turn books into personalized, reusable capabilities.",
+    "longDescription": "Reads and verifies complete books through NotebookLM, learns the reader's context, creates an adaptive learning path, and derives only justified mental models, skills, and specialized agents.",
+    "developerName": "Miaad Noferesti",
+    "category": "Productivity",
+    "capabilities": ["skills", "agents", "mcp"],
+    "defaultPrompt": "Read this complete book, learn what matters to me, and turn it into a personalized learning path and reusable capabilities."
+  },
+  "mcpServers": "./.mcp.json"
+}
